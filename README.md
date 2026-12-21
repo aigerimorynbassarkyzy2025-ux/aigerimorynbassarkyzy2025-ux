@@ -1,5 +1,6 @@
-## Hi there 👋
+# Aigerim Abdullayeva
+### Computer Science Student | Aspiring Cybersecurity Professional
 
-# About Me
+I am a Computer Science student interested in cybersecurity, information security, and problem-solving. With a background in mathematics and an interest in understanding how technology works, I am currently building my knowledge through the Google Cybersecurity Certificate.
 
-I am a Computer Science student with a growing interest in cybersecurity and information security. My background in mathematics and analytical thinking helps me approach problems logically and understand complex systems. Currently, I am developing my cybersecurity knowledge through the Google Cybersecurity Certificate and exploring how technology can be used to protect sensitive information and digital systems.
+**Current focus:** Cybersecurity | Computer Science | Problem-solving
